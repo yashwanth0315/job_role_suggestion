@@ -1,0 +1,16 @@
+<!-- templates/index.html -->
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Job Role Suggestion</title>
+  </head>
+  <body style="font-family: Arial, sans-serif; padding: 40px;">
+    <h2>Upload Grade Card (PDF)</h2>
+    <form action="/predict" method="post" enctype="multipart/form-data">
+      <input type="file" name="gradecard" accept=".pdf" required>
+      <br><br>
+      <button type="submit">Predict Job Roles</button>
+    </form>
+  </body>
+</html>

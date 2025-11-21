@@ -1,0 +1,10 @@
+Flask
+pytesseract
+pillow
+PyMuPDF
+pandas
+numpy
+matplotlib
+xgboost
+scikit-learn
+joblib
